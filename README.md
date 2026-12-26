@@ -38,6 +38,7 @@ If you find this useful, a ⭐ helps others discover it.
 - **[FindYourSaaS](https://findyoursaas.com)** — SaaS directory
 - **[Micro SaaS Examples](https://microsaasexamples.com)** _(paid (DodoPayments))_ — SaaS product listing
 - **[SaaSBison](https://saasbison.com)** — SaaS product listing
+- **[CodeTrendy](https://codetrendy.com/)** _(free with badge, or from $21)_ — Directory of new startups, dev tools and online products
 - **[SaaSHub](https://saashub.com)** — SaaS product listing
 - **[Saassy Board](https://saassy.app)** — SaaS product listing
 - **[GetApp](https://www.getapp.com)** — Gartner-owned software discovery platform
